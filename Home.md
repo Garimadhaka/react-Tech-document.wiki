@@ -48,12 +48,12 @@ handleName: function(newName) {
    this.setState({ childsName: newName });
 }
 
+### Should this Component have state?
 
-Changing props and state
-                                               props	state
-Can get initial value from parent Component?	Yes	Yes
-Can be changed by parent Component?	        Yes	No
-Can set default values inside Component?*	Yes	Yes
-Can change inside Component?	                No	Yes
-Can set initial value for child Components?	Yes	Yes
-Can change in child Components?	                Yes	No
+state is optional. Since state increases complexity and reduces predictability, a Component without state is preferable. Even though you clearly can't do without state in an interactive app, you should avoid having too many Stateful Components.
+
+Component types
+
+Stateless Component — Only props, no state. There's not much going on besides the render() function and all their logic revolves around the props they receive. This makes them very easy to follow.
+
+Stateful Component — Both props and state. We also call these state managers. They are in charge of client-server communication (XHR, web sockets, etc.), processing data and responding to user events. These sort of logistics should be encapsulated in a moderate number of Stateful Components, while all visualization and formatting logic should move downstream into as many Stateless Components as possible.
