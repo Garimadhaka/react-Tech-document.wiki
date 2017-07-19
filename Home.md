@@ -19,6 +19,11 @@ React can be used with other frameworks.
 9) Compatible with JQuery.
 10) use camelcase for events ex "onClick" instead of "onclick".
 11) React recommends using inline styles. When you want to set inline styles, you need to use camelCase syntax. React will also automatically append px after the number value on specific elements.
+12) Naming Convention
+HTML tags are always using lowercase tag names, while React components starts with Uppercase.
+You should use className and htmlFor as XML attribute names instead of class and for.
+This is explained on React official page −
+Since JSX is JavaScript, identifiers such as class and for are discouraged as XML attribute names. Instead, React DOM components expect DOM property names like className and htmlFor, respectively.
 
 ## Benefits of JSX
 1) JSX is faster because it performs optimization while compiling code to JavaScript.
