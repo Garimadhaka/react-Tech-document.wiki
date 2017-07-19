@@ -14,10 +14,11 @@ React can be used with other frameworks.
 4) To wrap java script component in jsx use {}.
 5) If else cannot be used inside jsx, ternary opartor is used.
 6) React recommends to use inline styling.
-7) Write comments in{/* your comment here...*/}.
+7) Write comments in{/* your comment here...*/} or {//comment..}
 8) this.props used in render method to render dynamic data. 
 9) Compatible with JQuery.
 10) use camelcase for events ex "onClick" instead of "onclick".
+11) React recommends using inline styles. When you want to set inline styles, you need to use camelCase syntax. React will also automatically append px after the number value on specific elements.
 
 ## Benefits of JSX
 1) JSX is faster because it performs optimization while compiling code to JavaScript.
