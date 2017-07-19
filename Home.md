@@ -8,16 +8,23 @@ React uses virtual DOM which is JavaScript object. This will improve apps perfor
 React can be used with other frameworks.
 
 ## Features of react:
-1) JSX
+1) JSX: JSX is a preprocessor step that adds XML syntax to JavaScript. We can definitely use React without JSX but JSX makes React a lot more elegant. 
 2) Unidirectional data flow: Implements only one way data flow.
-3) Components approach,Parts of components should be encapsulated in div while returning from render function
-4) To wrap java script component in jsx use {}
+3) Components approach,Parts of components should be encapsulated in div while returning from render function.
+4) To wrap java script component in jsx use {}.
 5) If else cannot be used inside jsx, ternary opartor is used.
 6) React recommends to use inline styling.
-7) Write comments in{/* your comment here...*/}
-8) this.props used in render method to render dynamic data 
-9) Compatible with JQuery
+7) Write comments in{/* your comment here...*/}.
+8) this.props used in render method to render dynamic data. 
+9) Compatible with JQuery.
 10) use camelcase for events ex "onClick" instead of "onclick".
+
+## Benefits of JSX
+1) JSX is faster because it performs optimization while compiling code to JavaScript.
+2) It is also type-safe and most of the errors can be caught during compilation.
+3) JSX makes it easier and faster to write templates if you are familiar with HTML.
+4) JSX Prevents Injection Attacks : By default, React DOM escapes any values embedded in JSX before rendering them. Thus it ensures that you can never inject anything that's not explicitly written in your application. Everything is converted to a string before being rendered. This helps prevent XSS (cross-site-scripting) attacks.
+
 
 ## Virtual DOM in React
 
@@ -27,7 +34,7 @@ Each time the underlying data changes in a React app, a new Virtual DOM represen
 
 Whenever anything may have changed, it runs diff algorithm(to find out the difference between fake and actual DOM) and rather than building the actual DOM from scratch, it updates the actual DOM with the result of diff.
 
-# States and Props of Components
+## States and Props of Components
 
 Both props and state are plain JS objects
 Both props and state changes trigger a render update
