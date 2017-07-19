@@ -48,7 +48,7 @@ handleName: function(newName) {
    this.setState({ childsName: newName });
 }
 
-### Should this Component have state?
+### Should Components have state?
 
 state is optional. Since state increases complexity and reduces predictability, a Component without state is preferable. Even though you clearly can't do without state in an interactive app, you should avoid having too many Stateful Components.
 
