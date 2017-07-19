@@ -21,8 +21,11 @@ React can be used with other frameworks.
 
 ## Virtual DOM in React
 
-Runs diff algorithm(to find out the difference between fake and actual DOM)
-Rather than building the actual DOM from scratch, it updates the actual DOM with the result of diff.
+Like the actual DOM, the Virtual DOM is a node tree that lists elements and their attributes and content as objects and properties. React’s render() method creates a node tree from React components and updates this tree in response to mutations in the data model, caused by actions.
+
+Each time the underlying data changes in a React app, a new Virtual DOM representation of the user interface is created.
+
+Whenever anything may have changed, it runs diff algorithm(to find out the difference between fake and actual DOM) and rather than building the actual DOM from scratch, it updates the actual DOM with the result of diff.
 
 
 STATE − The state should be avoided as much as possible. It is good practice to centralize the state and pass it down the component tree as props. Whenever you have group of components that needs the same data, you should set container element around them that will hold the state. Flux pattern is a nice way of handling the state in React apps.
