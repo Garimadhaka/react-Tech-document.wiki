@@ -8,8 +8,7 @@ React uses virtual DOM which is JavaScript object. This will improve apps perfor
 React can be used with other frameworks.
 
 ## Features of react:
-1)JSX: React uses JSX for templating instead of regular JavaScript. It is not necessary to use it, but there are some pros that comes with it.JSX is faster because it performs optimization while compiling code to JavaScript.
-It is also type-safe and most of the errors can be caught during compilation. JSX makes it easier and faster to write templates if you are familiar with HTML.
+1) JSX
 2) Unidirectional data flow: Implements only one way data flow.
 3) Components approach,Parts of components should be encapsulated in div while returning from render function
 4) To wrap java script component in jsx use {}
