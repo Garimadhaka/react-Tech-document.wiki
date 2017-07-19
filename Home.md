@@ -18,5 +18,14 @@ Each time the underlying data changes in a React app, a new Virtual DOM represen
 
 Whenever anything may have changed, it runs diff algorithm(to find out the difference between fake and actual DOM) and rather than building the actual DOM from scratch, it updates the actual DOM with the result of diff.
 
+# States and Props of Components
 
-STATE − The state should be avoided as much as possible. It is good practice to centralize the state and pass it down the component tree as props. Whenever you have group of components that needs the same data, you should set container element around them that will hold the state. Flux pattern is a nice way of handling the state in React apps.
+Both props and state are plain JS objects
+Both props and state changes trigger a render update
+Both props and state are deterministic. If your Component generates different outputs for the same combination of props and state then you're doing something wrong.
+
+If a Component needs to alter one of its attributes at some point in time, that attribute should be part of its state, otherwise it should just be a prop for that Component, because props are immutable.
+
+States: The heart of every React component is its “state”, an object that determines how that component renders & behaves. In other words, “state” is what allows you to create components that are dynamic and interactive. The state starts with a default value when a Component mounts and then suffers from mutations in time (mostly generated from user events).
+
+Props: props (short for properties) are a Component's configuration. A Component cannot change its props, but it is responsible for putting together the props of its child Components.
