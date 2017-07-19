@@ -8,16 +8,17 @@ React uses virtual DOM which is JavaScript object. This will improve apps perfor
 React can be used with other frameworks.
 
 ## Features of react:
-1> JSX
-2> Unidirectional data flow: Implements only one way data flow
-3> Components approach.
-4> Parts of components should be encapsulated in div
-5> To wrap java script component in jsx use {}.
-6> If else cannot be used inside jsx, ternary opartor is used.
-7> React recommends to use inline styling.
-8> Write comments in{/* your comment here...*/}
-9> this.props used in render method to render dynamic data
-10> Compatible with JQuery
+JSX
+Unidirectional data flow: Implements only one way data flow
+Components approach.
+Parts of components should be encapsulated in div
+To wrap java script component in jsx use {}.
+If else cannot be used inside jsx, ternary opartor is used.
+React recommends to use inline styling.
+Write comments in{/* your comment here...*/}
+this.props used in render method to render dynamic data
+Compatible with JQuery
+use camelcase for events onClick instead of onclick.
 
 ## Virtual DOM in React
 
