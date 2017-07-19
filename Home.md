@@ -9,9 +9,9 @@ React can be used with other frameworks.
 
 ## Features of react:
 1)JSX: React uses JSX for templating instead of regular JavaScript. It is not necessary to use it, but there are some pros that comes with it.
-JSX is faster because it performs optimization while compiling code to JavaScript.
-It is also type-safe and most of the errors can be caught during compilation.
-JSX makes it easier and faster to write templates if you are familiar with HTML.
+ -->JSX is faster because it performs optimization while compiling code to JavaScript.
+ -->It is also type-safe and most of the errors can be caught during compilation.
+ -->JSX makes it easier and faster to write templates if you are familiar with HTML.
 
 2) Unidirectional data flow: Implements only one way data flow.
 
@@ -91,7 +91,7 @@ Stateless Component — Only props, no state. There's not much going on besides 
 
 Stateful Component — Both props and state. We also call these state managers. They are in charge of client-server communication (XHR, web sockets, etc.), processing data and responding to user events. These sort of logistics should be encapsulated in a moderate number of Stateful Components, while all visualization and formatting logic should move downstream into as many Stateless Components as possible.
 
-# React best practices, methods and techniques which will help to stay consistency during development.
+## React best practices, methods and techniques which will help to stay consistency during development.
 
 STATE − The state should be avoided as much as possible. It is good practice to centralize the state and pass it down the component tree as props. Whenever you have group of components that needs the same data, you should set container element around them that will hold the state.
 
