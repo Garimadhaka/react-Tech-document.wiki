@@ -39,7 +39,7 @@ this.setState({ childsName: 'New name' }); and React will propagate it to the ch
  ### what if the child needs to change its name prop?
 
 This is usually done through child events and parent callbacks. The child might expose an event called, for example, onNameChanged. The parent would then subscribe to the event by passing a callback handler. 
-MyChild name={this.state.childsName} onNameChanged={this.handleName} />
+<MyChild name={this.state.childsName} onNameChanged={this.handleName} />
 
 The child would pass its requested new name as an argument to the event callback by calling, e.g., this.props.onNameChanged('New name'), and the parent would use the name in the event handler to update its state.
 
