@@ -8,7 +8,28 @@ React uses virtual DOM which is JavaScript object. This will improve apps perfor
 React can be used with other frameworks.
 
 ## Features of react:
-JSX, Unidirectional data flow: Implements only one way data flow, Components approach,Parts of components should be encapsulated in div while returning from render function, To wrap java script component in jsx use {},If else cannot be used inside jsx, ternary opartor is used, React recommends to use inline styling,Write comments in{/* your comment here...*/}, this.props used in render method to render dynamic data, Compatible with JQuery, use camelcase for events onClick instead of onclick.
+1)JSX: React uses JSX for templating instead of regular JavaScript. It is not necessary to use it, but there are some pros that comes with it.
+JSX is faster because it performs optimization while compiling code to JavaScript.
+It is also type-safe and most of the errors can be caught during compilation.
+JSX makes it easier and faster to write templates if you are familiar with HTML.
+
+2) Unidirectional data flow: Implements only one way data flow.
+
+3) Components approach,Parts of components should be encapsulated in div while returning from render function
+
+4) To wrap java script component in jsx use {}
+
+5) If else cannot be used inside jsx, ternary opartor is used.
+
+6) React recommends to use inline styling.
+
+7) Write comments in{/* your comment here...*/}
+
+8) this.props used in render method to render dynamic data 
+
+9) Compatible with JQuery
+
+10) use camelcase for events ex "onClick" instead of "onclick".
 
 ## Virtual DOM in React
 
@@ -69,3 +90,13 @@ Component types
 Stateless Component — Only props, no state. There's not much going on besides the render() function and all their logic revolves around the props they receive. This makes them very easy to follow.
 
 Stateful Component — Both props and state. We also call these state managers. They are in charge of client-server communication (XHR, web sockets, etc.), processing data and responding to user events. These sort of logistics should be encapsulated in a moderate number of Stateful Components, while all visualization and formatting logic should move downstream into as many Stateless Components as possible.
+
+# React best practices, methods and techniques which will help to stay consistency during development.
+
+STATE − The state should be avoided as much as possible. It is good practice to centralize the state and pass it down the component tree as props. Whenever you have group of components that needs the same data, you should set container element around them that will hold the state.
+
+PROP TYPES − The propTypes should always be defined. This will help you track all props in your app and it will also be useful to any developers working on the same project.
+
+RENDER − Most of the app's logic should be moved inside render method. You should try to minimize logic in component lifecycle methods and move that logic in render method. The less state and props you are using, the cleaner your code will be. You should always make your state as simple as possible. If you need to calculate something from state or props you can do it inside render method.
+
+COMPOSITION − React team suggests to use single responsibility principle. This means that one component should only be responsible for one functionality. If some of your components have with more than one functionality, you should refactor and create new component for every functionality.
