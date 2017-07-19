@@ -27,6 +27,11 @@ Both props and state are deterministic. If your Component generates different ou
 If a Component needs to alter one of its attributes at some point in time, that attribute should be part of its state, otherwise it should just be a prop for that Component, because props are immutable.
 
 States: The heart of every React component is its “state”, an object that determines how that component renders & behaves. In other words, “state” is what allows you to create components that are dynamic and interactive. The state starts with a default value when a Component mounts and then suffers from mutations in time (mostly generated from user events).
+State changes will trigger a number of methods to hook into:
+1) shouldComponentUpdate
+2) componentWillUPdate
+3) render
+4) componentDidUpdate
 
 Props: props (short for properties) are a Component's configuration. A Component cannot change its props, but it is responsible for putting together the props of its child Components.
 
