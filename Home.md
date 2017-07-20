@@ -92,7 +92,7 @@ handleName: function(newName) {
 6) **componentDidUpdate** is called just after rendering.
 7) **componentWillUnmount** is called after the component is unmounted from the dom.
 
-### Should Components have state?
+## Should Components have state?
 
 state is optional. Since state increases complexity and reduces predictability, a Component without state is preferable. Even though you clearly can't do without state in an interactive app, you should avoid having too many Stateful Components.
 
